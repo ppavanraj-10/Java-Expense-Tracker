@@ -8,7 +8,7 @@ public class Main {
     public static void main(String[] args) {
 
         ExpenseManager manager = new ExpenseManager();
-        int idCounter = 1;
+        
         int choice;
 
         do {
