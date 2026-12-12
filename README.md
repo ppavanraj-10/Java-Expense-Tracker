@@ -1,6 +1,6 @@
 # 💰 Personal Expense Tracker
 
-A simple console-based Personal Expense Tracker developed using Core Java. This application helps users manage their daily expenses, track spending, and maintain expense records through file handling.
+A simple console-based Personal Expense Tracker developed using Core Java. This application helps users manage daily expenses, track spending, and maintain expense records using file handling.
 
 ## 🚀 Features
 
@@ -15,7 +15,7 @@ A simple console-based Personal Expense Tracker developed using Core Java. This 
 
 ## 🛠️ Technologies Used
 
-- Java
+- Core Java
 - Object-Oriented Programming (OOP)
 - ArrayList
 - Exception Handling
@@ -27,48 +27,49 @@ A simple console-based Personal Expense Tracker developed using Core Java. This 
 ```text
 Java-Expense-Tracker/
 │
-├── src/
-│   ├── Expense.java
-│   ├── ExpenseManager.java
-│   └── Main.java
-│
-├── expenses.txt
+├── Expense.java
+├── ExpenseManager.java
+├── Main.java
 ├── README.md
 └── .gitignore
 ```
 
 ## ▶️ How to Run
 
-1. Clone the repository:
+**Prerequisites:** Java JDK 8 or above.
+
+### 1. Clone the repository
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 ```
 
-2. Navigate to the project directory.
-
-3. Compile the Java files:
+### 2. Navigate to the project directory
 
 ```bash
-javac -d out src/*.java
+cd Java-Expense-Tracker
 ```
 
-4. Run the application:
+### 3. Compile the Java files
 
 ```bash
-java -cp out Main
+javac Expense.java ExpenseManager.java Main.java
+```
+
+### 4. Run the application
+
+```bash
+java Main
 ```
 
 ## 📚 Learning Outcomes
 
-Through this project, I gained practical experience in:
-
-- Implementing Object-Oriented Programming concepts.
-- Managing collections using ArrayList.
-- Handling user inputs and exceptions.
-- Performing CRUD operations.
-- Reading and writing data using file handling.
-- Organizing Java applications into multiple classes.
+- Understanding Object-Oriented Programming concepts.
+- Working with ArrayList and collections.
+- Implementing CRUD operations.
+- Handling exceptions and user inputs.
+- Performing file handling for permanent data storage.
+- Organizing Java code using multiple classes.
 
 ## 👨‍💻 Author
 
@@ -78,4 +79,4 @@ B.Tech – Computer Science and Engineering
 
 ---
 
-⭐ If you
+⭐ Feel free to explore this project!
