@@ -3,13 +3,13 @@ import java.util.Scanner;
 
 public class Main {
 
+    static Scanner scanner = new Scanner(System.in);
+
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
         ExpenseManager manager = new ExpenseManager();
-
-        int choice;
         int idCounter = 1;
+        int choice;
 
         do {
 
@@ -24,17 +24,22 @@ public class Main {
             System.out.println("6. Exit");
             System.out.println("================================");
 
-            System.out.print("Enter your choice: ");
-            choice = scanner.nextInt();
-            scanner.nextLine();
+            choice = readInteger("Enter your choice: ");
 
             switch (choice) {
 
                 case 1:
 
-                    System.out.print("Enter amount: ");
-                    double amount = scanner.nextDouble();
-                    scanner.nextLine();
+                    double amount;
+
+                    do {
+                        amount = readDouble("Enter amount: ");
+
+                        if (amount <= 0) {
+                            System.out.println("Amount must be greater than zero!");
+                        }
+
+                    } while (amount <= 0);
 
                     System.out.print("Enter category: ");
                     String category = scanner.nextLine();
@@ -68,8 +73,7 @@ public class Main {
 
                 case 4:
 
-                    System.out.print("Enter Expense ID to delete: ");
-                    int deleteId = scanner.nextInt();
+                    int deleteId = readInteger("Enter Expense ID: ");
 
                     manager.deleteExpense(deleteId);
                     break;
@@ -88,11 +92,39 @@ public class Main {
 
                 default:
 
-                    System.out.println("Invalid choice! Please try again.");
+                    System.out.println("Invalid choice! Select between 1 and 6.");
             }
 
         } while (choice != 6);
 
         scanner.close();
+    }
+
+    public static int readInteger(String message) {
+
+        while (true) {
+
+            try {
+                System.out.print(message);
+                return Integer.parseInt(scanner.nextLine());
+
+            } catch (NumberFormatException e) {
+                System.out.println("Please enter a valid integer!");
+            }
+        }
+    }
+
+    public static double readDouble(String message) {
+
+        while (true) {
+
+            try {
+                System.out.print(message);
+                return Double.parseDouble(scanner.nextLine());
+
+            } catch (NumberFormatException e) {
+                System.out.println("Please enter a valid amount!");
+            }
+        }
     }
 }
