@@ -48,7 +48,7 @@ public class Main {
                     String description = scanner.nextLine();
 
                     Expense expense = new Expense(
-                        idCounter++,
+                        manager.getNextId(),
                         amount,
                         category,
                         description,
